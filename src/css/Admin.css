@@ -1,0 +1,78 @@
+.admin-screen {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+}
+
+.admin-logo h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Task Form Layout: assignee left, title center, button right */
+.task-form-flex {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.task-title-input {
+    flex: 2;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    text-align: center;
+    /* title text centered */
+}
+
+.task-assignee-select {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.task-submit-button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    background-color: #4f46e5;
+    color: white;
+    cursor: pointer;
+}
+
+.task-submit-button:hover {
+    background-color: #6366f1;
+}
+
+/* Task List */
+.task-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background-color: #e2e8f0;
+    margin-bottom: 8px;
+}
+
+.task-assignee {
+    flex: 1;
+    text-align: left;
+    font-weight: 500;
+}
+
+.task-title {
+    flex: 2;
+    text-align: center;
+    font-weight: 600;
+}
